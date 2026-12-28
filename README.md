@@ -30,10 +30,25 @@ If you're working on an open source project and could use a hand, write to [cont
 
 ## Tech stack
 
-- **Languages:** Kotlin, Java, Python, CSS, HTML, JavaScript
-- **Android:** Android, Jetpack Compose, Android Studio, Gradle, JUnit, GitHub Actions
-- **Tools & homelab:** Git, Docker, Ollama, Fedora Linux, Debian, Arch Linux, Raspberry Pi, Arduino
-- **Also familiar with:** React Native, Expo, Node.js, Express
+<p>
+  <strong>Languages</strong><br />
+  <img src="assets/icons/kotlin.svg" alt="Kotlin" /> <img src="assets/icons/java.svg" alt="Java" /> <img src="assets/icons/python.svg" alt="Python" /> <img src="assets/icons/css.svg" alt="CSS" /> <img src="assets/icons/html.svg" alt="HTML" /> <img src="assets/icons/javascript.svg" alt="JavaScript" />
+</p>
+
+<p>
+  <strong>Android</strong><br />
+  <img src="assets/icons/android.svg" alt="Android" /> <img src="assets/icons/compose.svg" alt="Jetpack Compose" /> <img src="assets/icons/androidstudio.svg" alt="Android Studio" /> <img src="assets/icons/gradle.svg" alt="Gradle" /> <img src="assets/icons/junit.svg" alt="JUnit" /> <img src="assets/icons/actions.svg" alt="CI with GitHub Actions" />
+</p>
+
+<p>
+  <strong>Tools &amp; homelab</strong><br />
+  <img src="assets/icons/git.svg" alt="Git" /> <img src="assets/icons/docker.svg" alt="Docker" /> <img src="assets/icons/ollama.svg" alt="Ollama (local LLMs)" /> <img src="assets/icons/fedora.svg" alt="Fedora Linux" /> <img src="assets/icons/debian.svg" alt="Debian" /> <img src="assets/icons/arch.svg" alt="Arch Linux" /> <img src="assets/icons/raspberrypi.svg" alt="Raspberry Pi" /> <img src="assets/icons/arduino.svg" alt="Arduino" />
+</p>
+
+<p>
+  <strong>Also familiar with</strong><br />
+  <img src="assets/icons/reactnative.svg" alt="React Native" /> <img src="assets/icons/expo.svg" alt="Expo" /> <img src="assets/icons/nodejs.svg" alt="Node.js" /> <img src="assets/icons/express.svg" alt="Express" />
+</p>
 
 ## Featured project
 
