@@ -75,5 +75,10 @@ If you're working on an open source project and could use a hand, write to [cont
 </p>
 
 <div align="center">
+  <p>
+    <img src="assets/lofi-cat.gif" height="64" alt="Orange cat sleeping in front of a laptop" />&nbsp;&nbsp;
+    <img src="assets/cat-laptop.gif" height="62" alt="Cat peeking over a laptop" />&nbsp;&nbsp;
+    <img src="assets/retro-mac.gif" height="62" alt="Retro Mac saying MEOW with a cat lying on the mouse" />
+  </p>
   <sub>Thanks for stopping by. Happy to talk about Android, Linux, or cats.</sub>
 </div>
