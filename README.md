@@ -16,6 +16,10 @@
   <a href="mailto:contato@felima.dev">contato@felima.dev</a>
 </p>
 
+<p align="center">
+  <strong>English</strong> · <a href="README.pt-BR.md">Português (BR)</a>
+</p>
+
 ---
 
 ## About me
