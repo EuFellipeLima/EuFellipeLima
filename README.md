@@ -69,6 +69,7 @@ If you're working on an open source project and could use a hand, write to [cont
 ## Open source & activity
 
 <!-- LATEST_CONTRIBUTION:START -->
+I contributed a bug fix to **[komi-store](https://github.com/komi-store/komi-store)**: [#1466 · add Monet safe-zone padding to monochrome icon](https://github.com/komi-store/komi-store/pull/1466).
 <!-- LATEST_CONTRIBUTION:END -->
 
 [See all public activity on GitHub](https://github.com/EuFellipeLima).
