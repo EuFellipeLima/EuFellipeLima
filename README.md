@@ -52,6 +52,12 @@ If you're working on an open source project and could use a hand, write to [cont
 
 ## Featured project
 
+<p align="center">
+  <a href="https://github.com/EuFellipeLima/motum-app-android">
+    <img src="assets/motum-showcase.webp" width="100%" alt="Motum banner: offline-first Android app with source-verified car specs and mechanical genealogy" />
+  </a>
+</p>
+
 **Motum** is an offline-first Android app for source-verified automotive specs and mechanical genealogy, split across three repositories: the Android app, the open JSON dataset, and the WebP media pipeline.
 
 [Android app](https://github.com/EuFellipeLima/motum-app-android) · [Dataset](https://github.com/EuFellipeLima/motum-db) · [Media pipeline](https://github.com/EuFellipeLima/motum-media)
