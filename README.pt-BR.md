@@ -68,6 +68,9 @@ O **Motum** é um app Android offline-first de fichas técnicas automotivas veri
 
 ## Open source & atividade
 
+<!-- LATEST_CONTRIBUTION:START -->
+<!-- LATEST_CONTRIBUTION:END -->
+
 [Ver toda a atividade pública no GitHub](https://github.com/EuFellipeLima).
 
 ## Estatísticas do GitHub

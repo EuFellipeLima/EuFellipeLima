@@ -68,6 +68,9 @@ If you're working on an open source project and could use a hand, write to [cont
 
 ## Open source & activity
 
+<!-- LATEST_CONTRIBUTION:START -->
+<!-- LATEST_CONTRIBUTION:END -->
+
 [See all public activity on GitHub](https://github.com/EuFellipeLima).
 
 ## GitHub stats
