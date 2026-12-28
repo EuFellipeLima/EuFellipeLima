@@ -1,6 +1,10 @@
 <h1 align="center">Hi, I'm Fellipe Lima</h1>
 
 <p align="center">
+  <img src="assets/cat-black.gif" width="120" alt="Black cat waving a paw" />
+</p>
+
+<p align="center">
   <strong>Computer Science student · Android with Kotlin &amp; Jetpack Compose</strong><br />
   Looking for my first opportunity as a junior developer<br />
   Rio de Janeiro, Brazil · Open to remote
@@ -15,6 +19,8 @@
 ---
 
 ## About me
+
+<img align="right" width="132" src="assets/cat-heart.gif" alt="Cat hugging a laptop with a heart" />
 
 I'm a Computer Science student from Rio de Janeiro, looking for my first opportunity as a junior developer. I like working with people on shared code, whether the job is a new feature or a bug that needs tracking down.
 
