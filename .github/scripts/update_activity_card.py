@@ -377,8 +377,8 @@ def render_card(activities, owner: str, lang: str) -> str:
         "  <defs>",
         f'    <clipPath id="content-clip"><rect x="88" y="0" width="474" height="{height}" /></clipPath>',
         "  </defs>",
-        f'  <rect x="1" y="1" width="{WIDTH - 2}" height="{height - 2}" rx="16" '
-        'fill="#161b22" stroke="#30363d" stroke-width="1.5" />',
+        f'  <rect x="1" y="1" width="{WIDTH - 2}" height="{height - 2}" rx="8" '
+        'fill="#0d1117" stroke="#30363d" stroke-width="1.5" />',
         f'  <g font-family="-apple-system, BlinkMacSystemFont, \'Segoe UI\', Roboto, Helvetica, Arial, sans-serif">',
         '    <rect x="20" y="14" width="28" height="28" rx="8" fill="#21262d" stroke="#30363d" />',
         '    <polyline points="26,28 30,28 33,21 37,35 40,25 42,28" fill="none" '
