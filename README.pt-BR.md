@@ -45,8 +45,13 @@ Se você mantém um projeto open source e precisar de uma mão, escreva para [co
 </p>
 
 <p>
-  <strong>Ferramentas &amp; homelab</strong><br />
-  <a href="https://git-scm.com/"><img src="assets/icons/git.svg" width="48" height="48" title="Git" alt="Git" /></a>&ensp;<a href="https://www.docker.com/"><img src="assets/icons/docker.svg" width="48" height="48" title="Docker" alt="Docker" /></a>&ensp;<a href="https://ollama.com/"><img src="assets/icons/ollama.svg" width="48" height="48" title="Ollama" alt="Ollama" /></a>&ensp;<a href="https://fedoraproject.org/"><img src="assets/icons/fedora.svg" width="48" height="48" title="Fedora Linux" alt="Fedora Linux" /></a>&ensp;<a href="https://www.debian.org/"><img src="assets/icons/debian.svg" width="48" height="48" title="Debian" alt="Debian" /></a>&ensp;<a href="https://archlinux.org/"><img src="assets/icons/arch.svg" width="48" height="48" title="Arch Linux" alt="Arch Linux" /></a>&ensp;<a href="https://www.raspberrypi.com/"><img src="assets/icons/raspberrypi.svg" width="48" height="48" title="Raspberry Pi" alt="Raspberry Pi" /></a>&ensp;<a href="https://www.arduino.cc/"><img src="assets/icons/arduino.svg" width="48" height="48" title="Arduino" alt="Arduino" /></a>
+  <strong>Ferramentas</strong><br />
+  <a href="https://git-scm.com/"><img src="assets/icons/git.svg" width="48" height="48" title="Git" alt="Git" /></a>
+</p>
+
+<p>
+  <strong>Homelab &amp; sistemas</strong><br />
+  <a href="https://www.docker.com/"><img src="assets/icons/docker.svg" width="48" height="48" title="Docker" alt="Docker" /></a>&ensp;<a href="https://ollama.com/"><img src="assets/icons/ollama.svg" width="48" height="48" title="Ollama" alt="Ollama" /></a>&ensp;<a href="https://fedoraproject.org/"><img src="assets/icons/fedora.svg" width="48" height="48" title="Fedora Linux" alt="Fedora Linux" /></a>&ensp;<a href="https://www.debian.org/"><img src="assets/icons/debian.svg" width="48" height="48" title="Debian" alt="Debian" /></a>&ensp;<a href="https://archlinux.org/"><img src="assets/icons/arch.svg" width="48" height="48" title="Arch Linux" alt="Arch Linux" /></a>&ensp;<a href="https://www.raspberrypi.com/"><img src="assets/icons/raspberrypi.svg" width="48" height="48" title="Raspberry Pi" alt="Raspberry Pi" /></a>&ensp;<a href="https://www.arduino.cc/"><img src="assets/icons/arduino.svg" width="48" height="48" title="Arduino" alt="Arduino" /></a>
 </p>
 
 <p>
