@@ -7,7 +7,7 @@
 <p align="center">
   <strong>Estudante de Ciência da Computação · Android com Kotlin &amp; Jetpack Compose</strong><br />
   Buscando minha primeira oportunidade como desenvolvedor júnior<br />
-  Rio de Janeiro, Brasil · Aberto a remoto
+  Rio de Janeiro, Brasil · Disponível para trabalho remoto
 </p>
 
 <p align="center">
@@ -32,7 +32,7 @@ Estou construindo o **[Motum](https://github.com/EuFellipeLima/motum-app-android
 
 Se você mantém um projeto open source e precisar de uma mão, escreva para [contato@felima.dev](mailto:contato@felima.dev).
 
-## Stack
+## Tecnologias
 
 <p>
   <strong>Linguagens</strong><br />
@@ -50,7 +50,7 @@ Se você mantém um projeto open source e precisar de uma mão, escreva para [co
 </p>
 
 <p>
-  <strong>Também tenho experiência com</strong><br />
+  <strong>Também tenho familiaridade com</strong><br />
   <a href="https://reactnative.dev/"><img src="assets/icons/reactnative.svg" width="48" height="48" title="React Native" alt="React Native" /></a>&ensp;<a href="https://expo.dev/"><img src="assets/icons/expo.svg" width="48" height="48" title="Expo" alt="Expo" /></a>&ensp;<a href="https://nodejs.org/"><img src="assets/icons/nodejs.svg" width="48" height="48" title="Node.js" alt="Node.js" /></a>&ensp;<a href="https://expressjs.com/"><img src="assets/icons/express.svg" width="48" height="48" title="Express" alt="Express" /></a>
 </p>
 
