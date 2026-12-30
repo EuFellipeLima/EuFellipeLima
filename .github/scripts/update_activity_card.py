@@ -3,9 +3,9 @@
 
 Reads the profile owner's public GitHub events, formats the latest relevant
 entries (pull requests, issues, pushes, reviews, releases and comments) and
-writes a self-contained SVG card to metrics.activity.svg. Uses only the Python
-standard library so the GitHub Actions workflow does not depend on external
-rendering actions.
+writes a self-contained SVG card. Supports English and Brazilian Portuguese
+through --lang. Uses only the Python standard library so the GitHub Actions
+workflow does not depend on external rendering actions.
 
 Set GITHUB_TOKEN in the environment for authenticated API requests.
 """
@@ -27,10 +27,29 @@ OWNER = os.environ.get("PROFILE_OWNER", "EuFellipeLima")
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
 API = "https://api.github.com"
 
-DEFAULT_OUTPUT = Path("metrics.activity.svg")
+DEFAULT_LANG = "en"
+DEFAULT_OUTPUTS = {
+    "en": Path("metrics.activity.svg"),
+    "pt-BR": Path("metrics.activity.pt-BR.svg"),
+}
 DEFAULT_LIMIT = 6
 MAX_EVENT_PAGES = 3
 PER_PAGE = 100
+
+MONTHS_PT = {
+    1: "jan",
+    2: "fev",
+    3: "mar",
+    4: "abr",
+    5: "mai",
+    6: "jun",
+    7: "jul",
+    8: "ago",
+    9: "set",
+    10: "out",
+    11: "nov",
+    12: "dez",
+}
 
 # Mirrors the activity filter previously configured in the workflow.
 ALLOWED_KINDS = {"pr", "issue", "push", "review", "release", "comment"}
@@ -145,12 +164,13 @@ def truncate(text: str, limit: int) -> str:
     return text[: limit - 1].rstrip() + "…"
 
 
-def format_event(event: dict, client: ApiClient):
+def format_event(event: dict, client: ApiClient, lang: str):
     event_type = event.get("type", "")
     kind = kind_for(event_type)
     if kind is None:
         return None
 
+    pt = lang == "pt-BR"
     payload = event.get("payload") or {}
     repo_full = ((event.get("repo") or {}).get("name") or "").strip()
     repo = repo_full.split("/", 1)[-1] if repo_full else "GitHub"
@@ -163,13 +183,22 @@ def format_event(event: dict, client: ApiClient):
         merged = bool(pull.get("merged")) or action == "merged"
         if action == "closed" and merged:
             action = "merged"
-        label = {
-            "opened": "Opened",
-            "closed": "Closed",
-            "reopened": "Reopened",
-            "merged": "Merged",
-        }.get(action, action.capitalize())
-        detail = f"{label} PR #{number}" if number else f"{label} a pull request"
+        if pt:
+            label = {
+                "opened": "Abriu",
+                "closed": "Fechou",
+                "reopened": "Reabriu",
+                "merged": "Mesclou",
+            }.get(action, "Atualizou")
+            detail = f"{label} o PR #{number}" if number else f"{label} um pull request"
+        else:
+            label = {
+                "opened": "Opened",
+                "closed": "Closed",
+                "reopened": "Reopened",
+                "merged": "Merged",
+            }.get(action, "Updated")
+            detail = f"{label} PR #{number}" if number else f"{label} a pull request"
         title = client.pull_title(repo_full, number)
         if not title:
             title = ((pull.get("head") or {}).get("ref") or "").strip()
@@ -180,10 +209,16 @@ def format_event(event: dict, client: ApiClient):
         issue = payload.get("issue") or {}
         number = issue.get("number") or payload.get("number")
         action = str(payload.get("action") or "updated").lower()
-        label = {"opened": "Opened", "closed": "Closed", "reopened": "Reopened"}.get(
-            action, action.capitalize()
-        )
-        detail = f"{label} issue #{number}" if number else f"{label} an issue"
+        if pt:
+            label = {"opened": "Abriu", "closed": "Fechou", "reopened": "Reabriu"}.get(
+                action, "Atualizou"
+            )
+            detail = f"{label} a issue #{number}" if number else f"{label} uma issue"
+        else:
+            label = {"opened": "Opened", "closed": "Closed", "reopened": "Reopened"}.get(
+                action, "Updated"
+            )
+            detail = f"{label} issue #{number}" if number else f"{label} an issue"
         title = clean_text(issue.get("title"))
         if title:
             detail = f"{detail} · {title}"
@@ -191,8 +226,8 @@ def format_event(event: dict, client: ApiClient):
     elif event_type == "PushEvent":
         ref = str(payload.get("ref") or "")
         branch = ref.split("/", 2)[-1] if ref.startswith("refs/") else ref
-        branch = branch or "a branch"
-        detail = f"Pushed to {branch}"
+        branch = branch or ("um branch" if pt else "a branch")
+        detail = f"Push para {branch}" if pt else f"Pushed to {branch}"
         message = ""
         commits = payload.get("commits")
         if isinstance(commits, list) and commits:
@@ -207,12 +242,27 @@ def format_event(event: dict, client: ApiClient):
         review = payload.get("review") or {}
         number = (payload.get("pull_request") or {}).get("number") or payload.get("number")
         state = str(review.get("state") or "commented").lower()
-        label = {
-            "approved": "Approved",
-            "changes_requested": "Requested changes on",
-            "commented": "Reviewed",
-        }.get(state, state.capitalize())
-        detail = f"{label} PR #{number}" if number else f"{label} a pull request"
+        if pt:
+            forms = {
+                "approved": ("Aprovou o PR", "Aprovou um pull request"),
+                "changes_requested": (
+                    "Pediu mudanças no PR",
+                    "Pediu mudanças em um pull request",
+                ),
+                "commented": ("Revisou o PR", "Revisou um pull request"),
+            }
+            full, generic = forms.get(state, ("Revisou o PR", "Revisou um pull request"))
+        else:
+            forms = {
+                "approved": ("Approved PR", "Approved a pull request"),
+                "changes_requested": (
+                    "Requested changes on PR",
+                    "Requested changes on a pull request",
+                ),
+                "commented": ("Reviewed PR", "Reviewed a pull request"),
+            }
+            full, generic = forms.get(state, ("Reviewed PR", "Reviewed a pull request"))
+        detail = f"{full} #{number}" if number else generic
         title = client.pull_title(repo_full, number)
         if title:
             detail = f"{detail} · {title}"
@@ -220,14 +270,24 @@ def format_event(event: dict, client: ApiClient):
     elif event_type == "IssueCommentEvent":
         issue = payload.get("issue") or {}
         number = issue.get("number") or payload.get("number")
-        detail = f"Commented on issue #{number}" if number else "Commented on an issue"
+        if pt:
+            detail = f"Comentou na issue #{number}" if number else "Comentou em uma issue"
+        else:
+            detail = f"Commented on issue #{number}" if number else "Commented on an issue"
         title = clean_text(issue.get("title"))
         if title:
             detail = f"{detail} · {title}"
 
     elif event_type == "PullRequestReviewCommentEvent":
         number = (payload.get("pull_request") or {}).get("number") or payload.get("number")
-        detail = f"Commented on PR #{number}" if number else "Commented on a pull request"
+        if pt:
+            detail = (
+                f"Comentou no PR #{number}" if number else "Comentou em um pull request"
+            )
+        else:
+            detail = (
+                f"Commented on PR #{number}" if number else "Commented on a pull request"
+            )
         title = client.pull_title(repo_full, number)
         if title:
             detail = f"{detail} · {title}"
@@ -235,12 +295,18 @@ def format_event(event: dict, client: ApiClient):
     elif event_type == "CommitCommentEvent":
         comment = payload.get("comment") or {}
         sha = str(comment.get("commit_id") or payload.get("sha") or "")[:7]
-        detail = f"Commented on commit {sha}" if sha else "Commented on a commit"
+        if pt:
+            detail = f"Comentou no commit {sha}" if sha else "Comentou em um commit"
+        else:
+            detail = f"Commented on commit {sha}" if sha else "Commented on a commit"
 
     elif event_type == "ReleaseEvent":
         release = payload.get("release") or {}
         name = clean_text(release.get("name") or release.get("tag_name"))
-        detail = f"Published release {name}" if name else "Published a release"
+        if pt:
+            detail = f"Publicou a release {name}" if name else "Publicou uma release"
+        else:
+            detail = f"Published release {name}" if name else "Published a release"
 
     if not detail:
         return None
@@ -254,19 +320,24 @@ def format_event(event: dict, client: ApiClient):
     }
 
 
-def format_date(value: str) -> str:
+def format_date(value: str, lang: str) -> str:
     try:
         moment = datetime.fromisoformat(value.replace("Z", "+00:00"))
     except ValueError:
         return ""
     now = datetime.now(timezone.utc)
+    if lang == "pt-BR":
+        label = f"{moment.day} {MONTHS_PT[moment.month]}"
+        if moment.year != now.year:
+            label = f"{label} {moment.year}"
+        return label
     label = f"{moment.strftime('%b')} {moment.day}"
     if moment.year != now.year:
         label = f"{label}, {moment.year}"
     return label
 
 
-def collect_activities(events, client: ApiClient, limit: int):
+def collect_activities(events, client: ApiClient, limit: int, lang: str):
     activities = []
     seen_threads = set()
     for event in events:
@@ -289,7 +360,7 @@ def collect_activities(events, client: ApiClient, limit: int):
                 if key in seen_threads:
                     continue
                 seen_threads.add(key)
-        activity = format_event(event, client)
+        activity = format_event(event, client, lang)
         if not activity:
             continue
         activities.append(activity)
@@ -298,7 +369,7 @@ def collect_activities(events, client: ApiClient, limit: int):
     return activities
 
 
-def render_card(activities, owner: str) -> str:
+def render_card(activities, owner: str, lang: str) -> str:
     height = HEADER_HEIGHT + max(1, len(activities)) * ROW_HEIGHT + BOTTOM_PADDING
     lines = [
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{WIDTH}" height="{height}" '
@@ -312,16 +383,23 @@ def render_card(activities, owner: str) -> str:
         '    <rect x="20" y="14" width="28" height="28" rx="8" fill="#21262d" stroke="#30363d" />',
         '    <polyline points="26,28 30,28 33,21 37,35 40,25 42,28" fill="none" '
         'stroke="#58a6ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />',
-        '    <text x="58" y="33.5" fill="#f0f6fc" font-size="16" font-weight="600">Recent activity</text>',
+        '    <text x="58" y="33.5" fill="#f0f6fc" font-size="16" font-weight="600">'
+        + ("Atividade recente" if lang == "pt-BR" else "Recent activity")
+        + "</text>",
         f'    <text x="{WIDTH - 20}" y="33.5" text-anchor="end" fill="#8b949e" font-size="12">@{html.escape(owner)}</text>',
         f'    <line x1="20" y1="54.5" x2="{WIDTH - 20}" y2="54.5" stroke="#21262d" stroke-width="1" />',
     ]
 
     if not activities:
         center_y = HEADER_HEIGHT + ROW_HEIGHT // 2 + 5
+        empty_label = (
+            "Nenhuma atividade pública recente"
+            if lang == "pt-BR"
+            else "No recent public activity"
+        )
         lines.append(
             f'    <text x="{WIDTH // 2}" y="{center_y}" text-anchor="middle" '
-            'fill="#8b949e" font-size="13">No recent public activity</text>'
+            f'fill="#8b949e" font-size="13">{empty_label}</text>'
         )
     else:
         for index, activity in enumerate(activities):
@@ -331,7 +409,7 @@ def render_card(activities, owner: str) -> str:
             repo = truncate(activity["repo"], 28)
             detail_limit = max(12, TEXT_LIMIT - len(repo) - 3)
             detail = truncate(activity["detail"], detail_limit)
-            date_label = format_date(activity["created_at"])
+            date_label = format_date(activity["created_at"], lang)
 
             if index:
                 lines.append(
@@ -358,10 +436,16 @@ def render_card(activities, owner: str) -> str:
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument(
+        "--lang",
+        choices=tuple(DEFAULT_OUTPUTS),
+        default=DEFAULT_LANG,
+        help=f"card language (default: {DEFAULT_LANG})",
+    )
+    parser.add_argument(
         "--out",
         type=Path,
-        default=DEFAULT_OUTPUT,
-        help="output SVG path (default: metrics.activity.svg)",
+        default=None,
+        help="output SVG path (default depends on language)",
     )
     parser.add_argument(
         "--limit",
@@ -376,13 +460,13 @@ def main() -> int:
     client = ApiClient()
     try:
         events = fetch_events(OWNER, client)
-        activities = collect_activities(events, client, args.limit)
+        activities = collect_activities(events, client, args.limit, args.lang)
     except (urllib.error.URLError, urllib.error.HTTPError, TimeoutError, ValueError) as error:
         print(f"Failed to fetch GitHub activity: {error}", file=sys.stderr)
         return 1
 
-    svg = render_card(activities, OWNER)
-    out_path = args.out
+    svg = render_card(activities, OWNER, args.lang)
+    out_path = args.out or DEFAULT_OUTPUTS[args.lang]
     out_path.parent.mkdir(parents=True, exist_ok=True)
     if out_path.is_file() and out_path.read_text(encoding="utf-8") == svg:
         print(f"{out_path}: already up to date ({len(activities)} events).")

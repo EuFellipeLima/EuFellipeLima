@@ -74,7 +74,7 @@ Contribuí com uma correção de bug no **[komi-store](https://github.com/komi-s
 
 <p align="center">
   <a href="https://github.com/EuFellipeLima">
-    <img src="metrics.activity.svg" width="640" alt="Atividade pública recente de EuFellipeLima no GitHub" />
+    <img src="metrics.activity.pt-BR.svg" width="640" alt="Atividade pública recente de EuFellipeLima no GitHub" />
   </a>
   <br />
   <sub>Atualizado automaticamente todos os dias pelo GitHub Actions · <a href="https://github.com/EuFellipeLima">Ver toda a atividade pública</a></sub>

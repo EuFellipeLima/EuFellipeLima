@@ -20,15 +20,17 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.METRICS_TOKEN }}
         run: python3 .github/scripts/update_contribution.py
 
-      - name: Update activity card
+      - name: Update activity cards
         env:
           GITHUB_TOKEN: ${{ secrets.METRICS_TOKEN }}
           PROFILE_OWNER: EuFellipeLima
-        run: python3 .github/scripts/update_activity_card.py
+        run: |
+          python3 .github/scripts/update_activity_card.py --lang en
+          python3 .github/scripts/update_activity_card.py --lang pt-BR
 
       - name: Commit profile changes
         run: |
-          targets="README.md metrics.activity.svg"
+          targets="README.md metrics.activity.svg metrics.activity.pt-BR.svg"
           if [ -f README.pt-BR.md ]; then
             targets="$targets README.pt-BR.md"
           fi
