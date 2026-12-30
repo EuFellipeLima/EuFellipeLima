@@ -10,7 +10,7 @@
 
 ## Icons
 
-- `assets/icons/*.svg` — rounded dark tiles built from [Devicon](https://devicon.dev/) (MIT License).
+- `assets/icons/*.svg` — 48×48 rounded dark tiles built from [Devicon](https://devicon.dev/) (MIT License).
 
 ## Motum banner
 

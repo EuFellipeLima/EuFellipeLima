@@ -36,22 +36,22 @@ Se você mantém um projeto open source e precisar de uma mão, escreva para [co
 
 <p>
   <strong>Linguagens</strong><br />
-  <img src="assets/icons/kotlin.svg" alt="Kotlin" /> <img src="assets/icons/java.svg" alt="Java" /> <img src="assets/icons/python.svg" alt="Python" /> <img src="assets/icons/css.svg" alt="CSS" /> <img src="assets/icons/html.svg" alt="HTML" /> <img src="assets/icons/javascript.svg" alt="JavaScript" />
+  <img src="assets/icons/kotlin.svg" width="48" height="48" title="Kotlin" alt="Kotlin" />&ensp;<img src="assets/icons/java.svg" width="48" height="48" title="Java" alt="Java" />&ensp;<img src="assets/icons/python.svg" width="48" height="48" title="Python" alt="Python" />&ensp;<img src="assets/icons/css.svg" width="48" height="48" title="CSS" alt="CSS" />&ensp;<img src="assets/icons/html.svg" width="48" height="48" title="HTML" alt="HTML" />&ensp;<img src="assets/icons/javascript.svg" width="48" height="48" title="JavaScript" alt="JavaScript" />
 </p>
 
 <p>
   <strong>Android</strong><br />
-  <img src="assets/icons/android.svg" alt="Android" /> <img src="assets/icons/compose.svg" alt="Jetpack Compose" /> <img src="assets/icons/androidstudio.svg" alt="Android Studio" /> <img src="assets/icons/gradle.svg" alt="Gradle" /> <img src="assets/icons/junit.svg" alt="JUnit" /> <img src="assets/icons/actions.svg" alt="CI com GitHub Actions" />
+  <img src="assets/icons/android.svg" width="48" height="48" title="Android" alt="Android" />&ensp;<img src="assets/icons/compose.svg" width="48" height="48" title="Jetpack Compose" alt="Jetpack Compose" />&ensp;<img src="assets/icons/androidstudio.svg" width="48" height="48" title="Android Studio" alt="Android Studio" />&ensp;<img src="assets/icons/gradle.svg" width="48" height="48" title="Gradle" alt="Gradle" />&ensp;<img src="assets/icons/junit.svg" width="48" height="48" title="JUnit" alt="JUnit" />&ensp;<img src="assets/icons/actions.svg" width="48" height="48" title="GitHub Actions" alt="GitHub Actions" />
 </p>
 
 <p>
   <strong>Ferramentas &amp; homelab</strong><br />
-  <img src="assets/icons/git.svg" alt="Git" /> <img src="assets/icons/docker.svg" alt="Docker" /> <img src="assets/icons/ollama.svg" alt="Ollama (LLMs locais)" /> <img src="assets/icons/fedora.svg" alt="Fedora Linux" /> <img src="assets/icons/debian.svg" alt="Debian" /> <img src="assets/icons/arch.svg" alt="Arch Linux" /> <img src="assets/icons/raspberrypi.svg" alt="Raspberry Pi" /> <img src="assets/icons/arduino.svg" alt="Arduino" />
+  <img src="assets/icons/git.svg" width="48" height="48" title="Git" alt="Git" />&ensp;<img src="assets/icons/docker.svg" width="48" height="48" title="Docker" alt="Docker" />&ensp;<img src="assets/icons/ollama.svg" width="48" height="48" title="Ollama" alt="Ollama" />&ensp;<img src="assets/icons/fedora.svg" width="48" height="48" title="Fedora Linux" alt="Fedora Linux" />&ensp;<img src="assets/icons/debian.svg" width="48" height="48" title="Debian" alt="Debian" />&ensp;<img src="assets/icons/arch.svg" width="48" height="48" title="Arch Linux" alt="Arch Linux" />&ensp;<img src="assets/icons/raspberrypi.svg" width="48" height="48" title="Raspberry Pi" alt="Raspberry Pi" />&ensp;<img src="assets/icons/arduino.svg" width="48" height="48" title="Arduino" alt="Arduino" />
 </p>
 
 <p>
   <strong>Também tenho experiência com</strong><br />
-  <img src="assets/icons/reactnative.svg" alt="React Native" /> <img src="assets/icons/expo.svg" alt="Expo" /> <img src="assets/icons/nodejs.svg" alt="Node.js" /> <img src="assets/icons/express.svg" alt="Express" />
+  <img src="assets/icons/reactnative.svg" width="48" height="48" title="React Native" alt="React Native" />&ensp;<img src="assets/icons/expo.svg" width="48" height="48" title="Expo" alt="Expo" />&ensp;<img src="assets/icons/nodejs.svg" width="48" height="48" title="Node.js" alt="Node.js" />&ensp;<img src="assets/icons/express.svg" width="48" height="48" title="Express" alt="Express" />
 </p>
 
 ## Projeto em destaque
