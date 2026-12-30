@@ -83,9 +83,9 @@ Contribuí com uma correção de bug no **[komi-store](https://github.com/komi-s
 ## Estatísticas do GitHub
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats-fast.vercel.app/api?username=EuFellipeLima&amp;show_icons=true&amp;theme=github_dark&amp;hide_border=false&amp;border_color=30363d&amp;include_all_commits=true&amp;hide_rank=true" alt="Estatísticas do GitHub de EuFellipeLima, incluindo todos os commits" />
+  <img height="165" src="https://github-readme-stats-fast.vercel.app/api?username=EuFellipeLima&amp;show_icons=true&amp;theme=github_dark&amp;hide_border=false&amp;border_color=30363d&amp;include_all_commits=true&amp;hide_rank=true&amp;locale=pt-br" alt="Estatísticas do GitHub de EuFellipeLima, incluindo todos os commits" />
   &nbsp;
-  <img height="165" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=EuFellipeLima&amp;layout=compact&amp;theme=github_dark&amp;hide_border=false&amp;border_color=30363d&amp;langs_count=6&amp;hide=json" alt="As seis linguagens mais usadas, sem JSON" />
+  <img height="165" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=EuFellipeLima&amp;layout=compact&amp;theme=github_dark&amp;hide_border=false&amp;border_color=30363d&amp;langs_count=6&amp;hide=json&amp;locale=pt-br" alt="As seis linguagens mais usadas, sem JSON" />
 </p>
 
 <div align="center">
