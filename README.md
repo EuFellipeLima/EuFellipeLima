@@ -99,5 +99,5 @@ I contributed a bug fix to **[komi-store](https://github.com/komi-store/komi-sto
     <img src="assets/cat-laptop.gif" height="62" alt="Cat peeking over a laptop" />&nbsp;&nbsp;
     <img src="assets/retro-mac.gif" height="62" alt="Retro Mac saying MEOW with a cat lying on the mouse" />
   </p>
-  <sub>Thanks for stopping by. Happy to talk about Android, Linux, or cats.</sub>
+  <sub>Thanks for stopping by. Happy to talk about Android, Linux, or cats. · <a href="assets/CREDITS.md">Assets &amp; credits</a></sub>
 </div>

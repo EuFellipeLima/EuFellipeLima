@@ -99,5 +99,5 @@ Contribuí com uma correção de bug no **[komi-store](https://github.com/komi-s
     <img src="assets/cat-laptop.gif" height="62" alt="Gato espiando por trás de um notebook" />&nbsp;&nbsp;
     <img src="assets/retro-mac.gif" height="62" alt="Mac retrô dizendo MEOW com um gato deitado no mouse" />
   </p>
-  <sub>Obrigado pela visita. Sempre bom conversar sobre Android, Linux ou gatos.</sub>
+  <sub>Obrigado pela visita. Sempre bom conversar sobre Android, Linux ou gatos. · <a href="assets/CREDITS.md">Créditos dos assets</a></sub>
 </div>
