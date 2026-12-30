@@ -2,7 +2,7 @@
 
 ## GIF stickers
 
-- `assets/cat-black.gif` — "Black Cat" by [meowbox](https://giphy.com/stickers/meowbox-dWTi2yiBnSq1K2MkTE), via GIPHY.
+- `assets/cat-black.gif` — "Black Cat" by [meowbox](https://giphy.com/stickers/meowbox-dWTi2yiBnSq1K2MkTE), via GIPHY; light rounded backdrop added for the GitHub profile.
 - `assets/cat-heart.gif` — "transparent cat" by [ohcimatti](https://giphy.com/stickers/I4xtW27rlkNnqmZ9Mw), via GIPHY.
 - `assets/cat-laptop.gif` — "Cat" by [meowbox](https://giphy.com/stickers/meowbox-ZCes4khR2025X0rOLY), via GIPHY.
 - `assets/lofi-cat.gif` — "Cat Sticker" by [Lofi Girl](https://giphy.com/stickers/XEr125ErzTjEJXLYuc), via GIPHY.
