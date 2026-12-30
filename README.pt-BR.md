@@ -72,7 +72,13 @@ O **Motum** é um app Android offline-first de fichas técnicas automotivas veri
 Contribuí com uma correção de bug no **[komi-store](https://github.com/komi-store/komi-store)**: [#1466 · add Monet safe-zone padding to monochrome icon](https://github.com/komi-store/komi-store/pull/1466).
 <!-- LATEST_CONTRIBUTION:END -->
 
-[Ver toda a atividade pública no GitHub](https://github.com/EuFellipeLima).
+<p align="center">
+  <a href="https://github.com/EuFellipeLima">
+    <img src="metrics.activity.svg" width="640" alt="Atividade pública recente de EuFellipeLima no GitHub" />
+  </a>
+  <br />
+  <sub>Atualizado automaticamente todos os dias pelo GitHub Actions · <a href="https://github.com/EuFellipeLima">Ver toda a atividade pública</a></sub>
+</p>
 
 ## Estatísticas do GitHub
 

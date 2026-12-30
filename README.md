@@ -72,7 +72,13 @@ If you're working on an open source project and could use a hand, write to [cont
 I contributed a bug fix to **[komi-store](https://github.com/komi-store/komi-store)**: [#1466 · add Monet safe-zone padding to monochrome icon](https://github.com/komi-store/komi-store/pull/1466).
 <!-- LATEST_CONTRIBUTION:END -->
 
-[See all public activity on GitHub](https://github.com/EuFellipeLima).
+<p align="center">
+  <a href="https://github.com/EuFellipeLima">
+    <img src="metrics.activity.svg" width="640" alt="Recent public GitHub activity for EuFellipeLima" />
+  </a>
+  <br />
+  <sub>Updated automatically every day by GitHub Actions · <a href="https://github.com/EuFellipeLima">See all public activity</a></sub>
+</p>
 
 ## GitHub stats
 
