@@ -85,7 +85,7 @@ I contributed a bug fix to **[komi-store](https://github.com/komi-store/komi-sto
 <p align="center">
   <img height="165" src="https://github-readme-stats-fast.vercel.app/api?username=EuFellipeLima&amp;show_icons=true&amp;theme=github_dark&amp;hide_border=false&amp;border_color=30363d&amp;include_all_commits=true&amp;hide_rank=true" alt="GitHub stats card for EuFellipeLima, all commits included" />
   &nbsp;
-  <img height="165" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=EuFellipeLima&amp;layout=compact&amp;theme=github_dark&amp;hide_border=false&amp;border_color=30363d&amp;langs_count=6&amp;hide=json" alt="Most used languages, top six languages, JSON excluded" />
+  <img height="165" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=EuFellipeLima&amp;layout=compact&amp;theme=github_dark&amp;hide_border=false&amp;border_color=30363d&amp;langs_count=6&amp;hide=json" alt="Most used languages, JSON excluded" />
 </p>
 
 <div align="center">
