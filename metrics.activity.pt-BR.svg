@@ -12,31 +12,31 @@
     <rect x="20" y="64.0" width="56" height="20" rx="10" fill="#da3633" />
     <text x="48" y="77.4" text-anchor="middle" fill="#ffffff" font-size="9.5" font-weight="700" letter-spacing="0.4">RELEASE</text>
     <text x="88" y="78.5" font-size="13" clip-path="url(#content-clip)"><tspan font-weight="600" fill="#f0f6fc">motum-app-android</tspan><tspan fill="#8b949e"> · Publicou a release v0.4.0-alpha: The Lineage &amp; Lens U…</tspan></text>
-    <text x="620" y="78.2" text-anchor="end" fill="#8b949e" font-size="12">31 dez</text>
+    <text x="620" y="78.2" text-anchor="end" fill="#8b949e" font-size="12">31 dez 2026</text>
     <line x1="20" y1="92" x2="620" y2="92" stroke="#21262d" stroke-width="1" />
     <rect x="20" y="100.0" width="56" height="20" rx="10" fill="#238636" />
     <text x="48" y="113.4" text-anchor="middle" fill="#ffffff" font-size="9.5" font-weight="700" letter-spacing="0.4">PUSH</text>
-    <text x="88" y="114.5" font-size="13" clip-path="url(#content-clip)"><tspan font-weight="600" fill="#f0f6fc">motum-app-android</tspan><tspan fill="#8b949e"> · Push para main · build: configure Play/GitHub release…</tspan></text>
-    <text x="620" y="114.2" text-anchor="end" fill="#8b949e" font-size="12">31 dez</text>
+    <text x="88" y="114.5" font-size="13" clip-path="url(#content-clip)"><tspan font-weight="600" fill="#f0f6fc">motum-db</tspan><tspan fill="#8b949e"> · Push para main · chore(release): bump version.json to v2026123…</tspan></text>
+    <text x="620" y="114.2" text-anchor="end" fill="#8b949e" font-size="12">31 dez 2026</text>
     <line x1="20" y1="128" x2="620" y2="128" stroke="#21262d" stroke-width="1" />
     <rect x="20" y="136.0" width="56" height="20" rx="10" fill="#238636" />
     <text x="48" y="149.4" text-anchor="middle" fill="#ffffff" font-size="9.5" font-weight="700" letter-spacing="0.4">PUSH</text>
-    <text x="88" y="150.5" font-size="13" clip-path="url(#content-clip)"><tspan font-weight="600" fill="#f0f6fc">EuFellipeLima</tspan><tspan fill="#8b949e"> · Push para main · fix: align tech stack badges and render…</tspan></text>
-    <text x="620" y="150.2" text-anchor="end" fill="#8b949e" font-size="12">30 dez</text>
+    <text x="88" y="150.5" font-size="13" clip-path="url(#content-clip)"><tspan font-weight="600" fill="#f0f6fc">motum-app-android</tspan><tspan fill="#8b949e"> · Push para main · feat(media): load vehicle photos dyn…</tspan></text>
+    <text x="620" y="150.2" text-anchor="end" fill="#8b949e" font-size="12">31 dez 2026</text>
     <line x1="20" y1="164" x2="620" y2="164" stroke="#21262d" stroke-width="1" />
-    <rect x="20" y="172.0" width="56" height="20" rx="10" fill="#1f6feb" />
-    <text x="48" y="185.4" text-anchor="middle" fill="#ffffff" font-size="9.5" font-weight="700" letter-spacing="0.4">PR</text>
-    <text x="88" y="186.5" font-size="13" clip-path="url(#content-clip)"><tspan font-weight="600" fill="#f0f6fc">komi-store</tspan><tspan fill="#8b949e"> · Mesclou o PR #1466 · fix(android): add Monet safe-zone paddi…</tspan></text>
-    <text x="620" y="186.2" text-anchor="end" fill="#8b949e" font-size="12">30 dez</text>
+    <rect x="20" y="172.0" width="56" height="20" rx="10" fill="#238636" />
+    <text x="48" y="185.4" text-anchor="middle" fill="#ffffff" font-size="9.5" font-weight="700" letter-spacing="0.4">PUSH</text>
+    <text x="88" y="186.5" font-size="13" clip-path="url(#content-clip)"><tspan font-weight="600" fill="#f0f6fc">motum-app-android</tspan><tspan fill="#8b949e"> · Push para main · fix(updater): remove duplicate Launc…</tspan></text>
+    <text x="620" y="186.2" text-anchor="end" fill="#8b949e" font-size="12">31 dez 2026</text>
     <line x1="20" y1="200" x2="620" y2="200" stroke="#21262d" stroke-width="1" />
     <rect x="20" y="208.0" width="56" height="20" rx="10" fill="#238636" />
     <text x="48" y="221.4" text-anchor="middle" fill="#ffffff" font-size="9.5" font-weight="700" letter-spacing="0.4">PUSH</text>
-    <text x="88" y="222.5" font-size="13" clip-path="url(#content-clip)"><tspan font-weight="600" fill="#f0f6fc">motum-app-android</tspan><tspan fill="#8b949e"> · Push para main · test(repository): extract and test s…</tspan></text>
-    <text x="620" y="222.2" text-anchor="end" fill="#8b949e" font-size="12">28 dez</text>
+    <text x="88" y="222.5" font-size="13" clip-path="url(#content-clip)"><tspan font-weight="600" fill="#f0f6fc">motum-app-android</tspan><tspan fill="#8b949e"> · Push para main · refactor(ui): migrate animations to…</tspan></text>
+    <text x="620" y="222.2" text-anchor="end" fill="#8b949e" font-size="12">31 dez 2026</text>
     <line x1="20" y1="236" x2="620" y2="236" stroke="#21262d" stroke-width="1" />
-    <rect x="20" y="244.0" width="56" height="20" rx="10" fill="#1f6feb" />
-    <text x="48" y="257.4" text-anchor="middle" fill="#ffffff" font-size="9.5" font-weight="700" letter-spacing="0.4">PR</text>
-    <text x="88" y="258.5" font-size="13" clip-path="url(#content-clip)"><tspan font-weight="600" fill="#f0f6fc">motum-app-android</tspan><tspan fill="#8b949e"> · Mesclou o PR #2 · test(repository): extract and test…</tspan></text>
-    <text x="620" y="258.2" text-anchor="end" fill="#8b949e" font-size="12">28 dez</text>
+    <rect x="20" y="244.0" width="56" height="20" rx="10" fill="#238636" />
+    <text x="48" y="257.4" text-anchor="middle" fill="#ffffff" font-size="9.5" font-weight="700" letter-spacing="0.4">PUSH</text>
+    <text x="88" y="258.5" font-size="13" clip-path="url(#content-clip)"><tspan font-weight="600" fill="#f0f6fc">motum-app-android</tspan><tspan fill="#8b949e"> · Push para main · build: configure Play/GitHub release…</tspan></text>
+    <text x="620" y="258.2" text-anchor="end" fill="#8b949e" font-size="12">31 dez 2026</text>
   </g>
 </svg>
